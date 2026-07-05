@@ -1,0 +1,15 @@
+{
+  "serial": { "port": "COM20", "baudrate": 19200, "parity": "N", "stopbits": 1, "bytesize": 8 },
+  "slave_id": 1,
+  "write_to": 3,
+  "scale": { "default": 100, "spindle.accel.*": 1000, "spindle.acoustic.*": 10 },
+  "map": {
+    "spindle.accel.x": 40001,
+    "spindle.accel.y": 40002,
+    "spindle.accel.z": 40003,
+    "spindle.accel.overall": 40004,
+    "spindle.acoustic.-": 40010,
+    "spindle.temp.-": 40020,
+    "spindle.current.-": 40030
+  }
+}

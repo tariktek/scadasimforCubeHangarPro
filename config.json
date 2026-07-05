@@ -1,0 +1,8 @@
+{
+  "mode": "virtual",
+  "physical_port": "COM20",
+  "virtual_port": "COM21",
+  "baudrate": 19200,
+  "slave_id": 1,
+  "note": "HHD Virtual Serial Port: COM20 (SLAVE) <-> COM21 (MASTER)"
+}
